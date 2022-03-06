@@ -10,49 +10,49 @@ author_profile: true
 
 ### Journal Articles
 
-* <font size="3em" color="black"> Sung-Jin Cho, Jae Ryun Chung, <b>Seung-Wook Kim</b>, Seung-Won Jung, and Sung-Jea Ko, "Compression Artifacts Reduction Using Fusion of Multiple Restoration Networks," <i>IEEE Access</i>, 2021.</font>
+1. <font size="3em" color="black"> Sung-Jin Cho, Jae Ryun Chung, <b>Seung-Wook Kim</b>, Seung-Won Jung, and Sung-Jea Ko, "Compression Artifacts Reduction Using Fusion of Multiple Restoration Networks," <i>IEEE Access</i>, 2021.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Keun-Soo Ko, Han-Eul Ko, and Victor Leung, "Edge Network-Assisted Real-Time Object Detection Framework for Autonomous Driving," <i>IEEE Network</i>, 2021.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Keun-Soo Ko, Han-Eul Ko, and Victor Leung, "Edge Network-Assisted Real-Time Object Detection Framework for Autonomous Driving," <i>IEEE Network</i>, 2021.</font>
 
-* <font size="3em" color="black"> Fan Ming*, <b>Seung-Wook Kim*</b>, Sung-Tae Kim, Jee-Young Sun, and Sung-Jea Ko, "Simple but Effective Scale Estimation for Monocular Visual Odometry in Road Driving Scenarios," <i>IEEE Access</i>, 2020. (*Equal contribution)</font>
+1. <font size="3em" color="black"> Fan Ming*, <b>Seung-Wook Kim*</b>, Sung-Tae Kim, Jee-Young Sun, and Sung-Jea Ko, "Simple but Effective Scale Estimation for Monocular Visual Odometry in Road Driving Scenarios," <i>IEEE Access</i>, 2020. (*Equal contribution)</font>
 
-* <font size="3em" color="black"> Seo-Won Ji, <b>Seung-Wook Kim</b>, Sung-Ho Chae, Dong-Pan Lim, and Sung-Jea Ko, "Quaternary Census Transform Based on the Human Visual System for Stereo Matching," <i>IEEE Access</i>, 2020.</font>
+1. <font size="3em" color="black"> Seo-Won Ji, <b>Seung-Wook Kim</b>, Sung-Ho Chae, Dong-Pan Lim, and Sung-Jea Ko, "Quaternary Census Transform Based on the Human Visual System for Stereo Matching," <i>IEEE Access</i>, 2020.</font>
 
-* <font size="3em" color="black"> Cheol-Hwan Yoo, Seo-Won Ji, Yong-Goo Shin, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Fast and Accurate 3D Hand Pose Estimation via Recurrent Neural Network for Capturing Hand Articulations," <i>IEEE Access</i>, 2020.</font>
+1. <font size="3em" color="black"> Cheol-Hwan Yoo, Seo-Won Ji, Yong-Goo Shin, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Fast and Accurate 3D Hand Pose Estimation via Recurrent Neural Network for Capturing Hand Articulations," <i>IEEE Access</i>, 2020.</font>
 
-* <font size="3em" color="black"> Yoon-Jae Yeo, Yong-Goo Shin, Min-Cheol Sagong, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Simple yet effective way for improving the performance of lossy image compression," to appear in <i>IEEE Signal Processing Letters</i>.</font>
+1. <font size="3em" color="black"> Yoon-Jae Yeo, Yong-Goo Shin, Min-Cheol Sagong, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Simple yet effective way for improving the performance of lossy image compression," to appear in <i>IEEE Signal Processing Letters</i>.</font>
 
-* <font size="3em" color="black"> Yong-Goo Shin, Min-Cheol Sagong, Yoon-Jae Yeo, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "PEPSI++: Fast and lightweight network for image inpainting," to appear in <i>IEEE Transactions on Neural Networks and Learning Systems</i>.</font>
+1. <font size="3em" color="black"> Yong-Goo Shin, Min-Cheol Sagong, Yoon-Jae Yeo, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "PEPSI++: Fast and lightweight network for image inpainting," to appear in <i>IEEE Transactions on Neural Networks and Learning Systems</i>.</font>
 
-* <font size="3em" color="black"> Ming Fan, Dae-Hong Lee, <b>Seung-Wook Kim</b>, Seung Park, and Sung-Jea Ko, "Optimization framework for inverse tone mapping using a single low dynamic range image," <i>Signal Processing: Image Communication</i>, 2019.</font>
+1. <font size="3em" color="black"> Ming Fan, Dae-Hong Lee, <b>Seung-Wook Kim</b>, Seung Park, and Sung-Jea Ko, "Optimization framework for inverse tone mapping using a single low dynamic range image," <i>Signal Processing: Image Communication</i>, 2019.</font>
 
-* <font size="3em" color="black"> Chul-Hwan Yoo, Yong-Gu Shin, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Context-aware encoding for clothing semantic parsing," <i>Electronics Letters</i>, 2019.</font>
+1. <font size="3em" color="black"> Chul-Hwan Yoo, Yong-Gu Shin, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Context-aware encoding for clothing semantic parsing," <i>Electronics Letters</i>, 2019.</font>
 
-* <font size="3em" color="black"> Bo-Sang Kim, Jee-Young Sun, <b>Seung-Wook Kim</b>, Mun-Cheon Kang, and Sung-Jea Ko, "CNN-based UGS method using Cartesian-to-polar coordinate transformation," <i>Electronics Letters</i>, 2018.</font>
+1. <font size="3em" color="black"> Bo-Sang Kim, Jee-Young Sun, <b>Seung-Wook Kim</b>, Mun-Cheon Kang, and Sung-Jea Ko, "CNN-based UGS method using Cartesian-to-polar coordinate transformation," <i>Electronics Letters</i>, 2018.</font>
 
-* <font size="3em" color="black"> Dae-Hong Lee, Ming Fan, <b>Seung-Wook Kim</b>, Mun-Cheon Kang, and Sung-Jea Ko, "High dynamic range image tone mapping based on asymmetric model of retinal adaptation," <i>Signal Processing: Image Communication</i>, 2018.</font>
+1. <font size="3em" color="black"> Dae-Hong Lee, Ming Fan, <b>Seung-Wook Kim</b>, Mun-Cheon Kang, and Sung-Jea Ko, "High dynamic range image tone mapping based on asymmetric model of retinal adaptation," <i>Signal Processing: Image Communication</i>, 2018.</font>
 
-* <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sang-Won Lee, and Sung-Jea Ko, "A novel contrast enhancement forensics based on convolutional neural networks," <i>Signal Processing: Image Communication</i>, 2018.</font>
+1. <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sang-Won Lee, and Sung-Jea Ko, "A novel contrast enhancement forensics based on convolutional neural networks," <i>Signal Processing: Image Communication</i>, 2018.</font>
 
-* <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sung-Ho Lee, Jae-Eun Choi, and Sung-Jea Ko, "Automatic facial pore analysis system using multi‐scale pore detection," <i>Skin Research and Technology</i>, 2017.</font>
+1. <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sung-Ho Lee, Jae-Eun Choi, and Sung-Jea Ko, "Automatic facial pore analysis system using multi‐scale pore detection," <i>Skin Research and Technology</i>, 2017.</font>
 
-* <font size="3em" color="black"> Bo-Sang Kim, Kang-A Chohi, Won-Jae Park, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Content-preserving video stitching method for multi-camera systems," <i>IEEE Transactions on Consumer Electronics</i>, 2017.</font>
+1. <font size="3em" color="black"> Bo-Sang Kim, Kang-A Chohi, Won-Jae Park, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Content-preserving video stitching method for multi-camera systems," <i>IEEE Transactions on Consumer Electronics</i>, 2017.</font>
 
-* <font size="3em" color="black"> Cheol-Hwan Yoo, <b>Seung-Wook Kim</b>, June-Young Jung, and Sung-Jea Ko, "High-dimensional feature extraction using bit-plane decomposition of local binary patterns for robust face recognition," <i>Journal of Visual Communication and Image Representation</i>, 2017.</font>
+1. <font size="3em" color="black"> Cheol-Hwan Yoo, <b>Seung-Wook Kim</b>, June-Young Jung, and Sung-Jea Ko, "High-dimensional feature extraction using bit-plane decomposition of local binary patterns for robust face recognition," <i>Journal of Visual Communication and Image Representation</i>, 2017.</font>
 
-* <font size="3em" color="black"> Young-Hyun Kim, Hoon Kim, <b>Seung-Wook Kim</b>, Hyo-Young Kim, and Sung-Jea Ko, "Illumination normalisation using convolutional neural network with application to face recognition," <i>Electronics Letters</i>, 2017.</font>
+1. <font size="3em" color="black"> Young-Hyun Kim, Hoon Kim, <b>Seung-Wook Kim</b>, Hyo-Young Kim, and Sung-Jea Ko, "Illumination normalisation using convolutional neural network with application to face recognition," <i>Electronics Letters</i>, 2017.</font>
 
-* <font size="3em" color="black"> June-Young Jung, <b>Seung-Wook Kim</b>, Seung Park, Byeong-Doo Choi, and Sung-Jea Ko, "Camera-Based Color Calibration Method for Multiple Flat-Panel Displays Using Smartphone," <i>Journal of Display Technology</i>, 2016.</font>
+1. <font size="3em" color="black"> June-Young Jung, <b>Seung-Wook Kim</b>, Seung Park, Byeong-Doo Choi, and Sung-Jea Ko, "Camera-Based Color Calibration Method for Multiple Flat-Panel Displays Using Smartphone," <i>Journal of Display Technology</i>, 2016.</font>
 
-* <font size="3em" color="black"> June-Young Jung, <b>Seung-Wook Kim</b>, Cheol-Hwan Yoo, Won-Jae Park, and Sung-Jea Ko, "LBP-ferns-based feature extraction for robust facial recognition," <i>IEEE Transactions on Consumer Electronics</i>, 2016.</font>
+1. <font size="3em" color="black"> June-Young Jung, <b>Seung-Wook Kim</b>, Cheol-Hwan Yoo, Won-Jae Park, and Sung-Jea Ko, "LBP-ferns-based feature extraction for robust facial recognition," <i>IEEE Transactions on Consumer Electronics</i>, 2016.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Cheol-Hwan Yoo, and Sung-Jea Ko, "Retinex-based illumination normalization using class-based illumination subspace for robust face recognition," <i>Signal Processing</i>, 2016.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Cheol-Hwan Yoo, and Sung-Jea Ko, "Retinex-based illumination normalization using class-based illumination subspace for robust face recognition," <i>Signal Processing</i>, 2016.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Byeong-Doo Choi, Won-Jae Park, and Sung-Jea Ko, "2D histogram equalisation based on the human visual system," <i>Electronics Letters</i>, 2016.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Byeong-Doo Choi, Won-Jae Park, and Sung-Jea Ko, "2D histogram equalisation based on the human visual system," <i>Electronics Letters</i>, 2016.</font>
 
-* <font size="3em" color="black"> Chunfei Ma, June-Young Jung, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Random projection-based partial feature extraction for robust face recognition," <i>Neurocomputing</i>, 2015.</font>
+1. <font size="3em" color="black"> Chunfei Ma, June-Young Jung, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Random projection-based partial feature extraction for robust face recognition," <i>Neurocomputing</i>, 2015.</font>
 
-* <font size="3em" color="black"> Lei Lei, <b>Seung-wook Kim</b>, Won-jae Park, Dae-hwan Kim, and Sung-jea Ko, "Eigen directional bit-planes for robust face recognition," <i>IEEE transactions on Consumer Electronics</i>, 2014.</font>
+1. <font size="3em" color="black"> Lei Lei, <b>Seung-wook Kim</b>, Won-jae Park, Dae-hwan Kim, and Sung-jea Ko, "Eigen directional bit-planes for robust face recognition," <i>IEEE transactions on Consumer Electronics</i>, 2014.</font>
 
 ### Conference Papers
 * <font size="3em" color="black"> Seo-Won Ji*, Jeong-Min Lee*, <b>Seung-Wook Kim</b>*, Jun-Pyo Hong, Seung-Jin Baek, Seung-Won Jung, and Sung-Jea Ko, "XYDeblur: Divide and Conquer for Single Image Deblurring

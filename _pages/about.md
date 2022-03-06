@@ -8,26 +8,24 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a staff researcher at Samsung Advanced Institute of Technology, Suwon, Korea. I was a research professor in the [School of Electrical Engineering](https://ee.korea.ac.kr/), [Korea University](http://korea.ac.kr/mbshome/mbs/university/), Seoul, Korea in 2019. I received the B.S. and Ph.D. degrees from [Korea University](http://korea.ac.kr/mbshome/mbs/university/), Seoul, Korea, in 2012 and 2019, respectively.
+I am currently an Assistant Professor of the Department of Electronic Engineering at [Pukyong National University](https://ee.pknu.ac.kr/ee/1), Busan, Korea. From 2020 to 2021, I was a staff researcher at Samsung Advanced Institute of Technology, Suwon, Korea. I was a research professor in the [School of Electrical Engineering](https://ee.korea.ac.kr/), [Korea University](http://korea.ac.kr/mbshome/mbs/university/), Seoul, Korea in 2019. I received the B.S. and Ph.D. degrees from [Korea University](http://korea.ac.kr/mbshome/mbs/university/), Seoul, Korea, in 2012 and 2019, respectively.
 
 ### Research Interests
 * Deep learning
 * Convolutional neural network
-* Object detection
-* Face Recognition
-* Image color enhancement
+* Transformers
+* Object detection & tracking
+* Image enhancement
 * Illumination/color normalization
 
 ### News
-* One paper has been accepted by IEEE Access.
-* One paper has been accepted by IEEE Network Magazine.
-* 1st/2nd places in AIM Raw-to-RGB mapping Track at ICCV 2019.
-* Two papers are accepted by ICCVW 2019.
-* 3rd place in NAVER AI Rush 2019 (Image classification & click-through rate prediction)
+* One paper has been accepted for presentation in CVPR 2022.
+* One paper has been accepted for publication in IEEE Access.
+* One paper has been accepted for publication in IEEE Network.
 
 ### Computer Skills
 * Operating systems: Windows, Ubuntu
 * Languages: C/C++, Python, MATLAB
 
 ### Contact Information
-* E-mail: swkim@dali.korea.ac.kr
+* E-mail: swkim@pknu.ac.kr

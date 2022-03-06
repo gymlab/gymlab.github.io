@@ -55,51 +55,54 @@ author_profile: true
 1. <font size="3em" color="black"> Lei Lei, <b>Seung-wook Kim</b>, Won-jae Park, Dae-hwan Kim, and Sung-jea Ko, "Eigen directional bit-planes for robust face recognition," <i>IEEE transactions on Consumer Electronics</i>, 2014.</font>
 
 ### Conference Papers
+
 1. <font size="3em" color="black"> Seo-Won Ji*, Jeong-Min Lee*, <b>Seung-Wook Kim</b>*, Jun-Pyo Hong, Seung-Jin Baek, Seung-Won Jung, and Sung-Jea Ko, "XYDeblur: Divide and Conquer for Single Image Deblurring
 ," to appear in <i>CVPR 2022</i>, New Orleans, USA, 2022. (*Equal contribution)</font>
 
-* <font size="3em" color="black"> Sung-Jin Cho, Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, and Sung-Jea Koo, "Parallel Feature Pyramid Network for Image Denoising," <i> ICCE 2020</i>, Las Vegas, USA, 2020.</font>
+1. <font size="3em" color="black"> Sung-Jin Cho, Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, and Sung-Jea Koo, "Parallel Feature Pyramid Network for Image Denoising," <i> ICCE 2020</i>, Las Vegas, USA, 2020.</font>
 
-* <font size="3em" color="black"> Min-Cheol Sagong, Yong-Goo Shin, <b>Seung-Wook Kim</b>, Seung Park, and Sung-Jea Ko, "PEPSI: Fast image inpainting with parallel decoding network," <i>CVPR 2019</i>, Long Beach, USA, 2019.</font>
+1. <font size="3em" color="black"> Min-Cheol Sagong, Yong-Goo Shin, <b>Seung-Wook Kim</b>, Seung Park, and Sung-Jea Ko, "PEPSI: Fast image inpainting with parallel decoding network," <i>CVPR 2019</i>, Long Beach, USA, 2019.</font>
 
-* <font size="3em" color="black"> Sung-Jin Cho, <b>Seung-Wook Kim</b>, Kwang-Hyun Uhm, Hyong-Keun Kook, and Sung-Jea Ko, "Learning an object detector using zoomed object regions," <i>ICEIC 2019</i>, Auckland, New Zealand, 2019.</font>
+1. <font size="3em" color="black"> Sung-Jin Cho, <b>Seung-Wook Kim</b>, Kwang-Hyun Uhm, Hyong-Keun Kook, and Sung-Jea Ko, "Learning an object detector using zoomed object regions," <i>ICEIC 2019</i>, Auckland, New Zealand, 2019.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Hyong-Keun Kook, Jee-Young Sun, Mun-Cheon Kang, and Sung-Jea Ko, "Parallel feature pyramid network for object
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Hyong-Keun Kook, Jee-Young Sun, Mun-Cheon Kang, and Sung-Jea Ko, "Parallel feature pyramid network for object
 detection," <i>ECCV 2018</i>, Munich, Germany, 2018.</font>
 
-* <font size="3em" color="black"> Sung-Jin Cho, <b>Seung-Wook Kim</b>, Jee-Young Sun, Kwang-Hyun Uhm, and Sung-Jea Ko, "Bi-Directional feature pyramid network for object detection," <i>ITC-CSCC 2018</i>, Bangkok, Thailand, 2018.</font>
+1. <font size="3em" color="black"> Sung-Jin Cho, <b>Seung-Wook Kim</b>, Jee-Young Sun, Kwang-Hyun Uhm, and Sung-Jea Ko, "Bi-Directional feature pyramid network for object detection," <i>ITC-CSCC 2018</i>, Bangkok, Thailand, 2018.</font>
 
-* <font size="3em" color="black"> Jee-Young Sun, Sang-Won Lee, Mun-Cheon Kang, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "A novel gastric ulcer differentiation system using
+1. <font size="3em" color="black"> Jee-Young Sun, Sang-Won Lee, Mun-Cheon Kang, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "A novel gastric ulcer differentiation system using
 convolutional neural networks," <i>IEEE 31st International Symposium on Computer-Based Medical Systems (CBMS) 2018</i>, Karlstad, Sweden, 2018.</font>
 
-* <font size="3em" color="black"> Hyong-Keun Kook, <b>Seung-Wook Kim</b>, Sang-Won Lee, Young-Hyun Kim, and Sung-Jea Ko, "Object detection with multi-scale context aggregation," <i>ICEIC 2018</i>, Hawaii, USA, 2018.</font>
+1. <font size="3em" color="black"> Hyong-Keun Kook, <b>Seung-Wook Kim</b>, Sang-Won Lee, Young-Hyun Kim, and Sung-Jea Ko, "Object detection with multi-scale context aggregation," <i>ICEIC 2018</i>, Hawaii, USA, 2018.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Hyong-Keun Kook, Young-Hyun Kim, Jee-Young Sun, and Sung-Jea Ko, "Single shot object detection using spatial pyramid pooling," <i>ICEIC 2018</i>, Hawaii, USA, 2018.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Hyong-Keun Kook, Young-Hyun Kim, Jee-Young Sun, and Sung-Jea Ko, "Single shot object detection using spatial pyramid pooling," <i>ICEIC 2018</i>, Hawaii, USA, 2018.</font>
 
-* <font size="3em" color="black"> Joon-Yeon Kim, <b>Seung-Wook Kim</b>, Hyo-Young Kim, Won-Jae Park, and Sung-Jea Ko, "Improved pedestrian detection using joint aggregated channel features," <i>ICEIC 2016</i>, Da Nang, Vietnam, 2016.</font>
+1. <font size="3em" color="black"> Joon-Yeon Kim, <b>Seung-Wook Kim</b>, Hyo-Young Kim, Won-Jae Park, and Sung-Jea Ko, "Improved pedestrian detection using joint aggregated channel features," <i>ICEIC 2016</i>, Da Nang, Vietnam, 2016.</font>
 
-* <font size="3em" color="black"> Ming Fan, June-Woo Yun, Keun-Young Byun, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Automatic color calibration method for multiple display system using smart phone," <i>ICGHIT 2015</i>, Da Nang, Vietnam, 2015.</font>
+1. <font size="3em" color="black"> Ming Fan, June-Woo Yun, Keun-Young Byun, <b>Seung-Wook Kim</b>, and Sung-Jea Ko, "Automatic color calibration method for multiple display system using smart phone," <i>ICGHIT 2015</i>, Da Nang, Vietnam, 2015.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Seung Park, and Sung-Jea Ko, "Enhanced illumination normalization for LBP-based face recognition," <i>ICEIC 2014</i>, Kota Kinabalu, Malaysia, 2014.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Seung Park, and Sung-Jea Ko, "Enhanced illumination normalization for LBP-based face recognition," <i>ICEIC 2014</i>, Kota Kinabalu, Malaysia, 2014.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Seung-Jun Lee, Aldo W. Morales, and Sung-Jea Ko, "Sensor fusion-based people counting system using the active appearance models," <i>ICCE 2013</i>, Las Vegas, USA, 2013.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, June-Young Jung, Seung-Jun Lee, Aldo W. Morales, and Sung-Jea Ko, "Sensor fusion-based people counting system using the active appearance models," <i>ICCE 2013</i>, Las Vegas, USA, 2013.</font>
 
 ### Workshop Papers
-* <font size="3em" color="black"> Ignatov et al., "AIM 2019 Challenge on RAW to RGB Mapping: Methods and Results," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
 
-* <font size="3em" color="black"> Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, Sung-Jin Cho, Jun-Pyo Hong, and Sung-Jea Ko, "W-Net: Two-Stage U-Net With Misaligned Data for Raw-to-RGB Mapping," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
+1. <font size="3em" color="black"> Ignatov et al., "AIM 2019 Challenge on RAW to RGB Mapping: Methods and Results," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
 
-* <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sang-Won Lee, Ye-Won Kim, and Sung-Jea Ko, "Reverse and Boundary Attention Network for Road Segmentations," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
+1. <font size="3em" color="black"> Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, Sung-Jin Cho, Jun-Pyo Hong, and Sung-Jea Ko, "W-Net: Two-Stage U-Net With Misaligned Data for Raw-to-RGB Mapping," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
 
-* <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Sung-Jin Cho, Kwang-Hyun Uhm, Seo-Won Ji, Sang-Won Lee, and Sung-Jea Ko, "Evaluating parameterization methods for convolutional neural network (CNN)-based image operators," <i>CVPRW 2019</i>, Long Beach, USA, 2019.</font>
+1. <font size="3em" color="black"> Jee-Young Sun, <b>Seung-Wook Kim</b>, Sang-Won Lee, Ye-Won Kim, and Sung-Jea Ko, "Reverse and Boundary Attention Network for Road Segmentations," <i>ICCVW 2019</i>, Seoul, Korea, 2019.</font>
 
-* <font size="3em" color="black"> Abdelhamed et al., "NTIRE 2019 challenge on real image denoising: Methods and results," <i>CVPRW 2019</i>, Long Beach, USA, 2019.</font>
+1. <font size="3em" color="black"> <b>Seung-Wook Kim</b>, Sung-Jin Cho, Kwang-Hyun Uhm, Seo-Won Ji, Sang-Won Lee, and Sung-Jea Ko, "Evaluating parameterization methods for convolutional neural network (CNN)-based image operators," <i>CVPRW 2019</i>, Long Beach, USA, 2019.</font>
+
+1. <font size="3em" color="black"> Abdelhamed et al., "NTIRE 2019 challenge on real image denoising: Methods and results," <i>CVPRW 2019</i>, Long Beach, USA, 2019.</font>
 
 ### Domestic Papers
-* <font size="3em" color="black"> <b>김승욱</b>, 김준연, 선지영, 고성제, "보행자 검출기의 성능 향상을 위한 인지시각 시스템의 특성에 기반한 특징 추출 기법," 대한전자공학회 추계학술대회 논문집, 2016.</font>
 
-* <font size="3em" color="black"> <b>김승욱</b>, 김준연, 김효영, 박원재, 고성제, "ACF 기반의 보행자 검출을 위한 대조비 향상 기법," 대한전자공학회 추계학술대회 논문집, 2015.</font>
+1. <font size="3em" color="black"> <b>김승욱</b>, 김준연, 선지영, 고성제, "보행자 검출기의 성능 향상을 위한 인지시각 시스템의 특성에 기반한 특징 추출 기법," 대한전자공학회 추계학술대회 논문집, 2016.</font>
 
-* <font size="3em" color="black"> 김준연, <b>김승욱</b>, 김효영, 박원재, 고성제, "ACF 기반 보행자 검출기 성능 향상을 위한 특징 결합 기법," 대한전자공학회 추계학술대회 논문집, 2015.</font>
+1. <font size="3em" color="black"> <b>김승욱</b>, 김준연, 김효영, 박원재, 고성제, "ACF 기반의 보행자 검출을 위한 대조비 향상 기법," 대한전자공학회 추계학술대회 논문집, 2015.</font>
 
-* <font size="3em" color="black"> 지서원, 강석재, <b>김승욱</b>, 김채성, 고성제, "손실된 동적 영역을 고려한 개선된 가중치 맵 기반의 다중 노출 영상 합성 방법," 대한전자공학회 하계학술대회 논문집, 2015.</font>
+1. <font size="3em" color="black"> 김준연, <b>김승욱</b>, 김효영, 박원재, 고성제, "ACF 기반 보행자 검출기 성능 향상을 위한 특징 결합 기법," 대한전자공학회 추계학술대회 논문집, 2015.</font>
+
+1. <font size="3em" color="black"> 지서원, 강석재, <b>김승욱</b>, 김채성, 고성제, "손실된 동적 영역을 고려한 개선된 가중치 맵 기반의 다중 노출 영상 합성 방법," 대한전자공학회 하계학술대회 논문집, 2015.</font>

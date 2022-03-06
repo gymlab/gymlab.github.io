@@ -4,13 +4,11 @@ permalink: /publications/
 author_profile: true
 ---
 
+<!--
 ### Submitted/In preparation
-* <font size="3em" color="black"> Yong-Goo Shin, Cheol-Hwan Yoo, <b>Seung-Wook Kim</b>, Euiyeol Oh, and Sung-Jea Ko, "Deep style learning with convolutional neural network for fashion recommendation," submitted to <i>Electronic Letters</i>.</font>
-
-* <font size="3em" color="black"> Seo-Won Ji*, <b>Seung-Wook Kim*</b>, Dong-Pan Lim, Sang-Won Lee, and Sung-Jea Ko, "Cascade noise estimation and network pruning method based on stochastic importance scoring for efficient image denoising," submitted to <i>Signal Processing</i>.</font>
+-->
 
 ### Journal Articles
-
 
 * <font size="3em" color="black"> Sung-Jin Cho, Jae Ryun Chung, <b>Seung-Wook Kim</b>, Seung-Won Jung, and Sung-Jea Ko, "Compression Artifacts Reduction Using Fusion of Multiple Restoration Networks," <i>IEEE Access</i>, 2021.</font>
 
@@ -57,6 +55,9 @@ author_profile: true
 * <font size="3em" color="black"> Lei Lei, <b>Seung-wook Kim</b>, Won-jae Park, Dae-hwan Kim, and Sung-jea Ko, "Eigen directional bit-planes for robust face recognition," <i>IEEE transactions on Consumer Electronics</i>, 2014.</font>
 
 ### Conference Papers
+* <font size="3em" color="black"> Seo-Won Ji*, Jeong-Min Lee*, <b>Seung-Wook Kim</b>*, Jun-Pyo Hong, Seung-Jin Baek, Seung-Won Jung, and Sung-Jea Ko, "XYDeblur: Divide and Conquer for Single Image Deblurring
+," to appear in <i>CVPR 2022</i>, New Orleans, USA, 2022. (*Equal contribution)</font>
+
 * <font size="3em" color="black"> Sung-Jin Cho, Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, and Sung-Jea Koo, "Parallel Feature Pyramid Network for Image Denoising," <i> ICCE 2020</i>, Las Vegas, USA, 2020.</font>
 
 * <font size="3em" color="black"> Min-Cheol Sagong, Yong-Goo Shin, <b>Seung-Wook Kim</b>, Seung Park, and Sung-Jea Ko, "PEPSI: Fast image inpainting with parallel decoding network," <i>CVPR 2019</i>, Long Beach, USA, 2019.</font>

@@ -29,4 +29,5 @@ I am currently an Assistant Professor of the Department of Electronic Engineerin
 
 ### Contact Information
 * E-mail: swkim@pknu.ac.kr
+* Phone: 051-629-6214
 * 사무실: 부경대학교 누리관 2214B

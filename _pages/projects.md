@@ -4,6 +4,9 @@ permalink: /projects/
 author_profile: true
 ---
 
+## On-Going Projects
+* "Network Architecture and Dataset Search for Real-Time Video Object Detection and Tracking," _National Research Foundation of Korea (NRF)_, 6/2022-Present
+
 ## Completed Projects
 * "Development of Global Multi-Target Tracking and Event Prediction Techniques Based on Real-Time Large-Scale Video Analysis (Deep-View)," _Institute for Information & commu-nications Technology Promotion (IITP)_, 3/2015-12/2019
 

@@ -57,7 +57,7 @@ author_profile: true
 ### Conference Papers
 
 1. <font size="3em" color="black"> Seo-Won Ji*, Jeong-Min Lee*, <b>Seung-Wook Kim</b>*, Jun-Pyo Hong, Seung-Jin Baek, Seung-Won Jung, and Sung-Jea Ko, "XYDeblur: Divide and Conquer for Single Image Deblurring
-," to appear in <i>CVPR 2022</i>, New Orleans, USA, 2022. (*Equal contribution)</font>
+," <i>CVPR 2022</i>, New Orleans, USA, 2022. (*Equal contribution)</font>
 
 1. <font size="3em" color="black"> Sung-Jin Cho, Kwang-Hyun Uhm, <b>Seung-Wook Kim</b>, Seo-Won Ji, and Sung-Jea Koo, "Parallel Feature Pyramid Network for Image Denoising," <i> ICCE 2020</i>, Las Vegas, USA, 2020.</font>
 

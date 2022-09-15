@@ -9,7 +9,7 @@ main:
   - title: "Projects"
     url: /projects/
 
- - title: "Lectures"
+  - title: "Lectures"
     url: /lectures/
 
 #  - title: "Blog Posts"

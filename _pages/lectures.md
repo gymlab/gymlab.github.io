@@ -11,7 +11,7 @@ author_profile: true
 
 ## 2022 Summer Seminar
 * Computer Vision
-* 
+
 ## 2022 Spring
 * Engineering Circuit Analysis (전기회로 이론)
 * Introduction to AI (인공지능 개론)

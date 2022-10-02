@@ -7,7 +7,7 @@ author_profile: true
 ## 2022 Fall
 * Programming Language (프로그래밍 언어)
 * Computer Networks (컴퓨터 네트워크)
-* Coputer Networks and Protocols (컴퓨터 네트워크 및 프로토콜)
+* Computer Networks and Protocols (컴퓨터 네트워크 및 프로토콜)
 
 ## 2022 Summer Seminar
 * Computer Vision

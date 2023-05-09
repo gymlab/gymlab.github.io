@@ -10,6 +10,8 @@ author_profile: true
 
 ### Journal Articles
 
+1. <font size="3em"> Se-ho Lee and <b>Seung-Wook Kim*</b>, "Dual-Branch Vision Transformer for Blind Image Quality Assessment," to appear in <i>Journal of Visual Communication and Image Representation</i>, 2023. (*Corresponding author)</font>
+
 1. <font size="3em" color="black"> Sung-Jin Cho, <b>Seung-Wook Kim*</b>, Seung-Won Jung, and Sung-Jea Ko, "Blur-Robust Object Detection Using Feature-Level Deblurring via Self-Guided Knowledge Distillation," <i>IEEE Access</i>, 2022. (*Corresponding author)</font>
 
 1. <font size="3em" color="black"> Sung-Jin Cho, Jae Ryun Chung, <b>Seung-Wook Kim</b>, Seung-Won Jung, and Sung-Jea Ko, "Compression Artifacts Reduction Using Fusion of Multiple Restoration Networks," <i>IEEE Access</i>, 2021.</font>

@@ -4,16 +4,22 @@ permalink: /projects/
 author_profile: true
 ---
 
-## On-Going Projects
-* "Network Architecture and Dataset Search for Real-Time Video Object Detection and Tracking," _National Research Foundation of Korea (NRF)_, 6/2022-Present
+## Ongoing Projects
 
-## Completed Projects
-* "Development of Global Multi-Target Tracking and Event Prediction Techniques Based on Real-Time Large-Scale Video Analysis (Deep-View)," _Institute for Information & commu-nications Technology Promotion (IITP)_, 3/2015-12/2019
+- **Development of a Multi-Institutional Endoscopic Digital Twin and Surgical Simulation World Model Platform Based on 4DGS and Federated Learning.** National Research Foundation of Korea (NRF), Mar. 2026 – Feb. 2031.
+- **BK21 Four.** Mar. 2022 – Present.
 
-* "Development of High Speed DNN based Video Segmentation Technology," _LG Electronics Co., Ltd._, 4/2017-7/2017
+## Previous Projects at Pukyong National University
 
-* "Research on image quality assessment and feature extraction from commercial multimedia," _Electronics and Telecommunications Research Institute (ETRI)_, 7/2014-1/2015
+- **Intelligent Mobile Vision: Efficient Federated MoE with Device-Specific Expert Models and Semi-Supervised Learning.** National Research Foundation of Korea (NRF), Sep. 2025 – Aug. 2026 (listed funding period).
+- **Network Architecture and Dataset Search for Real-Time Video Object Detection and Tracking.** National Research Foundation of Korea (NRF), Jun. 2022 – Feb. 2025.
 
-* "Development for Image Compensation method for Interactive Broadcasting," _Electronics and Telecommunications Research Institute (ETRI)_, 7/2014-1/2015
+## Earlier Research Projects
 
-* "Open platform development for see-through smart glasses with smart vision," _National IT Industry Promotion Agency (NIPA)_, 1/2012–2/2015
+- **Development of Global Multi-Target Tracking and Event Prediction Techniques Based on Real-Time Large-Scale Video Analysis (Deep-View).** Institute for Information & Communications Technology Promotion (IITP), Mar. 2015 – Dec. 2019.
+- **Development of High Speed DNN based Video Segmentation Technology.** LG Electronics Co., Ltd., Apr. 2017 – Jul. 2017.
+- **Research on image quality assessment and feature extraction from commercial multimedia.** Electronics and Telecommunications Research Institute (ETRI), Jul. 2014 – Jan. 2015.
+- **Development for Image Compensation method for Interactive Broadcasting.** Electronics and Telecommunications Research Institute (ETRI), Jul. 2014 – Jan. 2015.
+- **Open platform development for see-through smart glasses with smart vision.** National IT Industry Promotion Agency (NIPA), Jan. 2012 – Feb. 2015.
+
+For additional laboratory updates, see [Vision Lab Projects](https://pknu-vlab.github.io/projects/).
